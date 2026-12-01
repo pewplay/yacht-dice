@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yacht Dice</title>
+  <link rel="stylesheet" href="style.css">
+  <style>:root { --bg: #1d3b2c; --accent: #ffcc33; }</style>
+</head>
+<body>
+  <main id="game-container">
+    <canvas id="game" aria-label="Yacht Dice game area"></canvas>
+
+    <div class="topbar">
+      <button id="pause-btn" class="icon-btn" type="button" aria-label="Pause"></button>
+      <button id="mute-btn" class="icon-btn" type="button" aria-label="Mute"></button>
+    </div>
+
+    <!-- Menu / pausa / fine partita -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-content">
+        <h1 id="overlay-title"></h1>
+        <p id="overlay-text"></p>
+        <div id="overlay-choices"></div>
+        <div id="overlay-buttons"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Percorsi SEMPRE relativi: il gioco viene pubblicato in /<nome-repo>/play/ -->
+  <script>window.PP_INFO = {"howToPlay": "Press Roll dice. Tap the dice you want to keep; held dice stay put on the next roll. After up to three rolls, tap an empty box on the score card to record the points shown. Each box can be used once. After thirteen rounds the highest total wins.", "controls": [{"input": "Space / Roll button", "action": "Roll the dice"}, {"input": "Tap a die / 1 – 5", "action": "Hold or release a die"}, {"input": "Tap a box", "action": "Score the roll there"}, {"input": "Esc / P", "action": "Pause"}], "tips": ["Aim for three of each number in the top half to earn the 35-point bonus.", "Keep Chance for a bad roll late in the game.", "With four dice in a row, roll the last one for the large straight.", "If you must take a zero, sacrifice Ones or the Yacht box late in the game."]};</script>
+  <script src="kit.js"></script>
+  <script src="art.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
+  "title": "Yacht Dice",
+  "description": "Roll five dice, keep the best and fill thirteen scoring boxes: full houses, straights and the Yacht. Free Yacht Dice in your browser.",
+  "about": "Yacht Dice is the classic poker dice game that inspired many famous family dice games. A game lasts thirteen rounds, and in each round you roll five dice up to three times, keeping any dice you like between rolls, before writing a score in one of the thirteen boxes of your score card.\n\nThe upper half rewards collecting a single number: ones, twos, threes and so on up to sixes. Reach 63 points there, the equivalent of three of each, and you earn a 35-point bonus. The lower half asks for poker-style combinations: three and four of a kind, a full house worth 25, a small straight of four worth 30, a large straight of five worth 40, and the Yacht itself, five of a kind, worth 50. Chance takes any roll as a safety net.\n\nEvery box must be filled, even with a zero, so deciding where to sacrifice a bad roll is half the game. Play solo for a high score or take turns against the computer.",
+  "howToPlay": "Press Roll dice. Tap the dice you want to keep; held dice stay put on the next roll. After up to three rolls, tap an empty box on the score card to record the points shown. Each box can be used once. After thirteen rounds the highest total wins.",
+  "controls": [
+    {
+      "input": "Space / Roll button",
+      "action": "Roll the dice"
+    },
+    {
+      "input": "Tap a die / 1 – 5",
+      "action": "Hold or release a die"
+    },
+    {
+      "input": "Tap a box",
+      "action": "Score the roll there"
+    },
+    {
+      "input": "Esc / P",
+      "action": "Pause"
+    }
+  ],
+  "tips": [
+    "Aim for three of each number in the top half to earn the 35-point bonus.",
+    "Keep Chance for a bad roll late in the game.",
+    "With four dice in a row, roll the last one for the large straight.",
+    "If you must take a zero, sacrifice Ones or the Yacht box late in the game."
+  ],
+  "faq": [
+    {
+      "question": "Is Yacht Dice free to play?",
+      "answer": "Yes. Yacht Dice is free and runs in your browser with no download or account."
+    },
+    {
+      "question": "How does the upper bonus work?",
+      "answer": "If the six upper boxes add up to 63 or more, you get 35 extra points."
+    },
+    {
+      "question": "What happens with a second Yacht?",
+      "answer": "If you already scored 50 in the Yacht box, each extra Yacht gives a 100-point bonus."
+    }
+  ],
+  "category": "Board",
+  "tags": [
+    "yacht dice",
+    "dice game",
+    "poker dice",
+    "score card",
+    "family"
+  ],
+  "author": "PewPlay",
+  "playMode": "SinglePlayer",
+  "orientation": "any",
+  "cover": "cover.jpg",
+  "screenshots": [
+    "screenshots/1.jpg",
+    "screenshots/2.jpg",
+    "screenshots/3.jpg"
+  ],
+  "added": "2026-12-01",
+  "draft": false
+}
