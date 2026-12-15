@@ -1,9 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Yacht Dice",
-  "description": "Roll five dice, keep the best and fill thirteen scoring boxes: full houses, straights and the Yacht. Free Yacht Dice in your browser.",
-  "about": "Yacht Dice is the classic poker dice game that inspired many famous family dice games. A game lasts thirteen rounds, and in each round you roll five dice up to three times, keeping any dice you like between rolls, before writing a score in one of the thirteen boxes of your score card.\n\nThe upper half rewards collecting a single number: ones, twos, threes and so on up to sixes. Reach 63 points there, the equivalent of three of each, and you earn a 35-point bonus. The lower half asks for poker-style combinations: three and four of a kind, a full house worth 25, a small straight of four worth 30, a large straight of five worth 40, and the Yacht itself, five of a kind, worth 50. Chance takes any roll as a safety net.\n\nEvery box must be filled, even with a zero, so deciding where to sacrifice a bad roll is half the game. Play solo for a high score or take turns against the computer.",
-  "howToPlay": "Press Roll dice. Tap the dice you want to keep; held dice stay put on the next roll. After up to three rolls, tap an empty box on the score card to record the points shown. Each box can be used once. After thirteen rounds the highest total wins.",
+  "description": "Roll five dice, keep the best and fill thirteen scoring boxes: full houses, straights and the Yacht. Solo, vs the computer, 2 players or online, free in your browser.",
+  "about": "Yacht Dice is the classic poker dice game that inspired many famous family dice games. A game lasts thirteen rounds, and in each round you roll five dice up to three times, keeping any dice you like between rolls, before writing a score in one of the thirteen boxes of your score card.\n\nThe upper half rewards collecting a single number: ones, twos, threes and so on up to sixes. Reach 63 points there, the equivalent of three of each, and you earn a 35-point bonus. The lower half asks for poker-style combinations: three and four of a kind, a full house worth 25, a small straight of four worth 30, a large straight of five worth 40, and the Yacht itself, five of a kind, worth 50. Chance takes any roll as a safety net, and every extra Yacht after the first adds a 100-point bonus.\n\nEvery box must be filled, even with a zero, so deciding where to sacrifice a bad roll is half the game. Play solo for a high score, take turns against the computer at three levels, share one device with a friend, or play online with a room code or a quick match.",
+  "howToPlay": "Press Roll dice. Tap the dice you want to keep; held dice stay put on the next roll. After up to three rolls, tap an empty box on the score card to record the points shown. Each box can be used once. After thirteen rounds the highest total wins. In 2-player and online games you fill your own score card in turn.",
   "controls": [
     {
       "input": "Space / Roll button",
@@ -26,7 +26,8 @@
     "Aim for three of each number in the top half to earn the 35-point bonus.",
     "Keep Chance for a bad roll late in the game.",
     "With four dice in a row, roll the last one for the large straight.",
-    "If you must take a zero, sacrifice Ones or the Yacht box late in the game."
+    "If you must take a zero, sacrifice Ones or the Yacht box late in the game.",
+    "The gold-outlined box is usually the best value for your roll right now."
   ],
   "faq": [
     {
@@ -40,6 +41,10 @@
     {
       "question": "What happens with a second Yacht?",
       "answer": "If you already scored 50 in the Yacht box, each extra Yacht gives a 100-point bonus."
+    },
+    {
+      "question": "Can I play Yacht Dice with a friend?",
+      "answer": "Yes. Play 2 players on one device taking turns, or online with a room code or a quick match. You each fill your own score card."
     }
   ],
   "category": "Board",
@@ -48,16 +53,18 @@
     "dice game",
     "poker dice",
     "score card",
-    "family"
+    "family",
+    "multiplayer",
+    "online"
   ],
   "author": "PewPlay",
-  "playMode": "SinglePlayer",
+  "playMode": "Both",
   "orientation": "any",
-  "cover": "cover.jpg",
+  "cover": "cover.png",
   "screenshots": [
-    "screenshots/1.jpg",
-    "screenshots/2.jpg",
-    "screenshots/3.jpg"
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png"
   ],
   "added": "2026-12-01",
   "draft": false
