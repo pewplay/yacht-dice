@@ -694,14 +694,49 @@
   function broadcastState() {
     if (room && mode === 'online' && room.isHost) sendMsg(publicState());
   }
+  // Firebase RTDB deletes null/empty values and stores arrays as objects:
+  // the initial sheets [{}, {}] vanish entirely in relay, and a sheet that
+  // is still empty drops out, shifting the other one. Normalize on receipt.
+  function asArray(v) {
+    if (Array.isArray(v)) return v.slice();
+    if (v && typeof v === 'object') {
+      var out = [];
+      Object.keys(v).forEach(function (k) {
+        var i = Number(k);
+        if (Number.isInteger(i) && i >= 0) out[i] = v[k];
+      });
+      return out;
+    }
+    return [];
+  }
   function applyState(m) {
     if (!m || m.gameNo !== gameNo || m.seq <= appliedSeq) return;
     appliedSeq = m.seq;
     var prevPhase = S ? S.phase : '';
+    var rawSheets = asArray(m.sheets), sheets = [];
+    for (var si = 0; si < 2; si++) {
+      var sh = rawSheets[si];
+      sheets.push(sh && typeof sh === 'object' ? sh : {});
+    }
+    var rawDice = asArray(m.dice), dice = [], rawHeld = asArray(m.held), held = [];
+    for (var di = 0; di < 5; di++) {
+      var dv = Number(rawDice[di]);
+      dice.push(dv >= 1 && dv <= 6 ? dv : di + 1);
+      held.push(!!rawHeld[di]);
+    }
     S = {
-      sheets: m.sheets, first: m.first, turn: m.turn, dice: m.dice, held: m.held,
-      rollsLeft: m.rollsLeft, phase: m.phase, winner: m.winner,
-      reason: m.reason || '', last: m.last
+      sheets: sheets.slice(0, 2),
+      first: m.first === 1 ? 1 : 0, turn: m.turn === 1 ? 1 : 0,
+      dice: dice.slice(0, 5), held: held.slice(0, 5),
+      rollsLeft: m.rollsLeft === undefined || m.rollsLeft === null ? 3
+        : Math.max(0, Math.min(3, Number(m.rollsLeft) || 0)),
+      phase: m.phase === 'over' ? 'over' : 'play',
+      winner: m.winner === undefined || m.winner === null ? null : Number(m.winner),
+      reason: typeof m.reason === 'string' ? m.reason : '',
+      last: m.last && typeof m.last === 'object' &&
+        (m.last.p === 0 || m.last.p === 1) && typeof m.last.k === 'string'
+        ? { p: m.last.p, k: m.last.k, v: Number(m.last.v) || 0, extra: Number(m.last.extra) || 0 }
+        : null
     };
     rolling = !!m.rolling;
     rollFaces = rolling ? S.dice.map(function () { return die(); }) : null;
