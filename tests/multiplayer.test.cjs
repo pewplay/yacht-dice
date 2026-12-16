@@ -52,8 +52,9 @@ const logs = [];
   await sleep(3000);
 
   const info = async p => p.evaluate(() => ({
-    hudTurn: document.getElementById('hud-turn').textContent,
-    hudCount: document.getElementById('hud-count').textContent,
+    hudTurn: document.getElementById('sb-status').textContent + ' · ' + document.getElementById('sb-label').textContent,
+    hudCount: document.getElementById('sb-name-0').textContent + ' ' + document.getElementById('sb-score-0').textContent + ' · ' + document.getElementById('sb-name-1').textContent + ' ' + document.getElementById('sb-score-1').textContent,
+    ping: document.getElementById('ping').classList.contains('hidden') ? null : document.getElementById('ping-ms').textContent,
     result: document.getElementById('result').textContent,
     rollDisabled: document.getElementById('btn-roll').disabled,
     rollText: document.getElementById('btn-roll').textContent,

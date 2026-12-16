@@ -2,7 +2,7 @@
 
 ▶ **[Play Yacht Dice on PewPlay](https://www.pewplay.com/yacht-dice/)** — free, in your browser, no download.
 
-Roll five dice, keep the best and fill thirteen scoring boxes: full houses, straights and the Yacht. Solo, vs the computer, 2 players or online, free in your browser.
+Roll five ivory dice on a yacht-club table, keep the best and fill thirteen scoring boxes: full houses, straights and the Yacht. Solo, vs the computer, 2 players or online, free in your browser.
 
 ## How to play
 
@@ -13,7 +13,8 @@ Press Roll dice. Tap the dice you want to keep; held dice stay put on the next r
 | Space / Roll button | Roll the dice |
 | Tap a die / 1 – 5 | Hold or release a die |
 | Tap a box | Score the roll there |
-| Esc / P | Pause |
+| Red button, top right | Fullscreen on/off, also from the menu |
+| Esc / P | Pause (in fullscreen, Esc leaves fullscreen) |
 
 ## Run it locally
 
